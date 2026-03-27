@@ -3,6 +3,7 @@ body {
   overflow: hidden;
   margin: 0;
 }
+
 svg {
   position: absolute;
   top: 50%;
