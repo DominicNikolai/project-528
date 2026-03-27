@@ -1,11 +1,7 @@
 const group = document.querySelector('#sphere');
-
 const fragment = new DocumentFragment();
-
 const ns = 'http://www.w3.org/2000/svg';
-
 const items = 60;
-
 const svg = document.querySelector('svg');
 
 Array(items)
